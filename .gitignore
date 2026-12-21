@@ -1,0 +1,14 @@
+data/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# 个人学习和求职材料，只留在本地
+docs/LEARNING_GUIDE.md
+docs/INTERVIEW_PREP_zh.md
+docs/INTERVIEW_PREP_en.md
+docs/RESUME_BULLETS.md
+docs/PROJECT_PLAN.md
+docs/HANDOFF_*.md
+docs/REVIEW_*.md

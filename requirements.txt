@@ -1,0 +1,16 @@
+# Python 3.13。版本锁定为本项目搭建和测试时实际使用的版本。
+pandas==3.1.2
+numpy==2.5.5
+pyarrow==26.0.1
+duckdb==2.0.1
+scipy==1.18.1
+scikit-learn==1.10.0
+lightgbm==4.7.0
+shap==0.54.1
+toad==0.1.7
+matplotlib==3.11.2
+jupyter==1.1.1
+# 无人值守执行 notebook（nbconvert --execute）用的两个包，jupyter 只间接带入，单独锁定
+nbconvert==7.18.0
+ipykernel==7.4.0
+pytest==9.2.0

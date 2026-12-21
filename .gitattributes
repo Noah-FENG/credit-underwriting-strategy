@@ -1,0 +1,7 @@
+# 文本文件一律用 Unix 换行符（LF），工作区和仓库都一样。
+# 本机 git 开了 core.autocrlf=true，没有这一行的话检出时会被转成 CRLF。
+* text=auto eol=lf
+
+# 二进制文件不做换行符转换。
+*.png binary
+*.parquet binary

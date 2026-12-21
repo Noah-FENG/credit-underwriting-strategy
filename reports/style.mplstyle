@@ -1,0 +1,31 @@
+# 所有 notebook 共用的图表样式：plt.style.use(STYLE_FILE)
+# 类别色按固定顺序使用（蓝、橙、青、黄、品红、绿、紫、红），这个顺序对色弱读者也区分得开，不要打乱。
+axes.prop_cycle: cycler('color', ['257de0', 'f47230', '00b894', 'f2a600', 'ee7fac', '008a17', '6a4ce2', 'ec4647'])
+
+figure.figsize: 10, 4
+figure.dpi: 110
+savefig.dpi: 150
+savefig.bbox: tight
+figure.facecolor: white
+
+font.size: 10
+text.color: 191919
+axes.titlesize: 12
+axes.titleweight: bold
+axes.titlelocation: left
+axes.labelcolor: 666666
+axes.labelsize: 10
+xtick.color: 666666
+ytick.color: 666666
+
+axes.spines.top: False
+axes.spines.right: False
+axes.edgecolor: bbbbbb
+axes.grid: True
+axes.grid.axis: y
+grid.color: e8e8e8
+grid.linewidth: 0.8
+axes.axisbelow: True
+
+lines.linewidth: 2
+legend.frameon: False
